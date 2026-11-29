@@ -1,0 +1,17 @@
+order,region,item,qty,price
+A100,North,idli,1,76
+A101,East,idli,3,76
+A102,South,dosa,4,32
+A103,South,idli,3,76
+A104,West,idli,3,76
+A105,West,coffee,6,62
+A106,East,coffee,9,62
+A107,East,idli,1,76
+A108,North,idli,9,76
+A109,East,dosa,4,32
+A110,South,dosa,9,32
+A111,South,samosa,8,41
+A112,North,tea,4,47
+A113,North,dosa,2,32
+A114,West,tea,9,47
+A115,South,dosa,2,32
